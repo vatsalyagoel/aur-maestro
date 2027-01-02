@@ -1,5 +1,5 @@
 pkgname=maestro
-pkgver=2.7.0
+pkgver=2.14.0
 pkgrel=1
 pkgdesc='Mobile UI testing framework'
 arch=('any')
@@ -9,7 +9,7 @@ depends=('bash' 'java-runtime-headless>=17')
 makedepends=('java-environment>=17')
 conflicts=('maestro-bin' 'maestro-dev')
 source=("${pkgname}-${pkgver}.tar.gz::https://github.com/mobile-dev-inc/maestro/archive/refs/tags/cli-${pkgver}.tar.gz")
-sha256sums=('6ff65eba63ec4910df59ddb1007044f964753c3b4a66464447c6676594809c0b')
+sha256sums=('a38011e6a286bea870b1085a33e3fcc2c3ee9823862ebe6356726dc94eb3befd')
 
 build() {
   cd "Maestro-cli-${pkgver}"
